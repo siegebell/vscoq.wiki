@@ -31,7 +31,7 @@
 "lambda": { "prefix": "\\lambda λ", "body": "λ", "description": "lambda" },
 "Mu": { "prefix": "\\Mu Μ", "body": "Μ", "description": "Mu" },
 "mu": { "prefix": "\\mu μ", "body": "μ", "description": "mu" },
-"Nu": { "prefix": "\\Nu ν", "body": "ν", "description": "Nu" },
+"Nu": { "prefix": "\\Nu Ν", "body": "Ν", "description": "Nu" },
 "nu": { "prefix": "\\nu ν", "body": "ν", "description": "nu" },
 "Xi": { "prefix": "\\Xi Ξ", "body": "Ξ", "description": "Xi" },
 "xi": { "prefix": "\\xi ξ", "body": "ξ", "description": "xi" },
